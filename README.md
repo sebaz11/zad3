@@ -1,1 +1,1 @@
-# zad3
+# zad3Wiersz od A
